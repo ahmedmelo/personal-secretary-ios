@@ -2,6 +2,9 @@
 
 تطبيق سكرتير شخصي بـ SwiftUI: مهام وشغل، منبه بأزرار رد من التنبيه، عادات، دايت، مفكرة، مواعيد، مقترحات يومية من غير ذكاء اصطناعي، ومؤقت تركيز. كل البيانات على الموبايل بس.
 
+## التحميل
+آخر نسخة دايماً هنا: https://github.com/ahmedmelo/personal-secretary-ios/releases/download/latest/MeloAssistant.ipa
+
 ## البناء
 كل push على `main` بيبني ملف `MeloAssistant.ipa` غير موقّع على GitHub Actions (تبويب **Actions** ← آخر تشغيل ← **Artifacts**).
 
